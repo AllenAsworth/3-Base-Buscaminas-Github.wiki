@@ -4,4 +4,4 @@
 
 <b>Curso: </b>2020/2021
 
-<img src:"![](https://drive.google.com/file/d/1VCrZ5EVKohBpfVXg4HrpQa5lG_VqgnwQ/view?usp=sharing)"></img>
+![](https://drive.google.com/file/d/1VCrZ5EVKohBpfVXg4HrpQa5lG_VqgnwQ/view?usp=sharing)
