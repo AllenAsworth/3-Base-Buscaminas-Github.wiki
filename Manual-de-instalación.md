@@ -21,3 +21,4 @@ Despues de que se haya creado el archivo .jar, ya se pueden borrar los archivos 
 <br></br>
 ## Como instalar el buscaminas en nuestro equipo
 
+Podeis descargar el buscaminas [a través de este link](https://github.com/AllenAsworth/3-Base-Buscaminas-Github/raw/master/ejecutable/Buscaminas.jar). Se os descargará automaticamente.
