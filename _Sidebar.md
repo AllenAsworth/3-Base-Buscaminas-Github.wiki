@@ -1,0 +1,1 @@
+![](https://github.com/AllenAsworth/3-Base-Buscaminas-Github/blob/master/imagenes%20para%20wiki%20Github/imagen%20mina.jpg)
