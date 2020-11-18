@@ -21,4 +21,12 @@ Despues de que se haya creado el archivo .jar, ya se pueden borrar los archivos 
 <br></br>
 ## Como instalar el buscaminas en nuestro equipo
 
-Podeis descargar el buscaminas [a través de este link](https://github.com/AllenAsworth/3-Base-Buscaminas-Github/raw/master/ejecutable/Buscaminas.jar). Se os descargará automaticamente.
+Podeis descargar el buscaminas [a través de este link](https://github.com/AllenAsworth/3-Base-Buscaminas-Github/raw/master/ejecutable/Buscaminas.jar). Se os descargará automaticamente. Este archivo no es malicioso, aunque Google os diga que "es peligroso". Si quereis instalarlo sin necesidad de descargar programas para ello, solamente llevad el archivo a vuestro escritorio y pulsad los botones Windows+R o id a Inicio/Simbolo del sistema.
+
+Para ejecutarlo debeis de escribir estos dos codigos nada mas y lo tendreis listo para su uso:
+
+<b>cd Desktop</b>
+
+<b>java -jar (nombre del archivo).jar</b>
+
+Listo. Ya teneis disponible este Buscaminas para jugar.
